@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+build-env/
+speaker/build/
+speaker/dist/
