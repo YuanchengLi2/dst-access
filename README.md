@@ -8,7 +8,7 @@ It reads the menus, tells you what's around you and which way it is, walks you t
 
 ## Install
 
-1. Download **DST Access.exe** from the [latest release](https://github.com/YuanchengLi2/dst-access/releases/latest).
+1. [Download DST.Access.exe](https://github.com/YuanchengLi2/dst-access/releases/latest/download/DST.Access.exe).
 2. Open it. Windows may say "Windows protected your PC", because the program isn't signed. Press Tab to **More info** and press Enter, then Tab to **Run anyway** and press Enter.
 3. The first time, it asks to add the mod to the game. Press Enter.
 4. Start Don't Starve Together. If it was already open, close it and start it again.
@@ -81,7 +81,7 @@ The keys, and what's said by itself, can be changed in the game: **Mods**, then 
 It adds a `dst-access` folder to the game's `mods` folder, and four lines at the end of `modsettings.lua` there, which keep the mod turned on and skip the game's extra warning about mods that aren't from the Steam Workshop. It doesn't use the internet or collect anything.
 
 To take it all out, close DST Access, press Windows+R, and run it with `--uninstall` after its path:
-`"C:\path\to\DST Access.exe" --uninstall`
+`"C:\path\to\DST.Access.exe" --uninstall`
 
 ## For developers
 
